@@ -18,7 +18,7 @@ Customers design a pergola in the browser, see it in a realistic scene and reque
 
 ### [Atesta](https://github.com/Sabanes/atesta-showcase)
 
-[![Atesta on the App Store](images/atesta.jpg)](https://github.com/Sabanes/atesta-showcase)
+[![Atesta on the App Store](images/atesta-app.jpg)](https://github.com/Sabanes/atesta-showcase)
 
 An iPhone app I built for finding the cheapest fuel in mainland Portugal, with price history, alerts and a Home Screen widget. Live on the [App Store](https://apps.apple.com/pt/app/atesta-abastece-por-menos/id6825085982) in Portuguese, English and Spanish.
 
